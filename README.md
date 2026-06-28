@@ -1,173 +1,85 @@
-# Satori
+# Satori 🌸
+**Understand Bitcoin. Naturally.**
 
-<div align="center">
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-<img src="./docs/assets/logo4.png" alt="Satori Logo" width="160"/>
-
-### **Understand Bitcoin. Naturally.**
-
-**An open-source AI-powered Bitcoin learning platform that helps complete beginners understand Bitcoin through personalized conversations, adaptive learning paths, and multilingual education.**
-
-</div>
+[Code of Conduct](CODE_OF_CONDUCT.md) • [Contributing](CONTRIBUTING.md) • [Roadmap](ROADMAP.md) • [Security](SECURITY.md) • [Changelog](CHANGELOG.md)
 
 ---
 
-## 🌍 Vision
+Satori is an AI-powered, multilingual Bitcoin learning platform engineered to help complete beginners understand Bitcoin through personalized conversations, adaptive learning paths, practical education, and robust offline capabilities. Powered by our AI teacher **Ora**, Satori transforms Bitcoin education from passive reading into an interactive, empathetic conversation.
 
-To become the world's most trusted platform for learning Bitcoin through personalized AI-powered education.
+## 1. Core Architecture Principles
+Satori is built as a mobile-first, offline-resilient platform structured around three core architectural engines:
 
----
+* **Ora AI Teaching Engine:** A conversational AI guidance layer designed to adapt explanations to each learner's native language, technical confidence, cultural background, and learning pace.
+* **Knowledge Engine & Offline Sync:** A localized, lightweight database and content synchronization engine that ensures continuous learning even under unreliable connectivity or expensive data constraints in emerging markets.
+* **Bitcoin & Self-Custody Core:** Integrated practical education tools allowing users to safely interact with simulated wallets, understand private keys, and explore Bitcoin transactions without financial risk.
 
-## 🎯 Mission
+For structural specs and product requirements, see the documentation in `docs/`:
+* 📄 [Product Requirements Document (PRD)](docs/PRD.md)
 
-Make high-quality Bitcoin education accessible to everyone, regardless of language, location, or technical experience.
+## 2. Key Features & Tech Stack
 
----
+### Features
+* **Personalized AI Teaching:** Interactive 1-on-1 conversations guided by Ora, breaking down complex concepts simply.
+* **Multilingual Accessibility:** Native support for global languages to break down traditional English-first educational barriers.
+* **Offline-First Capability:** Seamless local caching and syncing so learners in the Global South never lose progress due to network dropouts.
+* **Interactive Self-Custody Practice:** Safe, simulated wallet environments to learn seed phrases and transaction verification hands-on.
+* **Scam Recognition Training:** Practical exercises designed to protect beginners from common speculation and fraud.
 
-## 🤔 Why Satori?
+### Technology Stack
+* **Frontend Client:** Flutter, Dart (Mobile-first iOS & Android)
+* **Backend & Core Systems:** Rust (High-performance knowledge engine and learning state management)
+* **AI & NLP Pipeline:** Ora Conversational Engine
+* **Development Tooling:** Justfile, Docker
 
-Learning Bitcoin today is harder than it should be.
-
-Most educational resources:
-
-* Assume prior technical knowledge.
-* Are scattered across books, videos, and websites.
-* Focus on self-directed learners.
-* Are primarily available in English.
-* Lack personalized guidance.
-
-Satori changes this by introducing **Ora**, an AI learning companion that teaches Bitcoin through natural conversations, stories, adaptive learning paths, and continuous feedback.
-
----
-
-## 🤖 Meet Ora
-
-Ora is Satori's AI teacher.
-
-Ora helps learners:
-
-* Explain Bitcoin using simple language.
-* Answer questions naturally.
-* Adapt lessons to every learner.
-* Reinforce learning through practice.
-* Build confidence step by step.
-
----
-
-## ✨ MVP Features
-
-* 🤖 AI-powered Bitcoin education
-* 🌍 Multilingual learning
-* 📱 Mobile-first experience
-* 🧠 Personalized learning journeys
-* 📚 Knowledge graph powered curriculum
-* 📴 Offline-first architecture
-* ⚡ Rust backend
-* 💙 Flutter mobile application
-* 🌎 Open-source community driven
-
----
-
-## 🏗️ Technology Stack
-
-### Mobile
-
-* Flutter
-* Dart
-* Riverpod
-* Drift (SQLite)
-
-### Backend
-
-* Rust
-* Axum
-* SQLx
-* PostgreSQL
-
-### AI
-
-* Ora AI
-* Retrieval-Augmented Generation (RAG)
-* Prompt Engineering
-* Knowledge Graph
-
----
-
-## 📂 Repository Structure
-
+## 3. Directory Structure
 ```text
 satori/
-
-├── apps/
-│   └── mobile/
-│
-├── crates/
-│   ├── api/
-│   ├── ai-engine/
-│   ├── knowledge-engine/
-│   ├── learning-engine/
-│   ├── recommendation-engine/
-│   ├── shared/
-│   └── storage/
-│
-├── content/
-│
-├── docs/
-│
-├── scripts/
-│
-├── tools/
-│
-└── .github/
+├── apps/               # Mobile client applications (Flutter)
+├── crates/             # Rust backend workspaces & core engines
+├── content/            # Multilingual curriculum & knowledge base
+├── docs/               # Technical specifications & PRD documentation
+├── scripts/            # Automation & build helper scripts
+└── tools/              # Internal development & testing utilities
 ```
 
----
+## 4. Local Development & Setup
+Satori uses `just` as a unified build and execution command runner. Ensure you have the tool runner installed:
 
-## 🚀 Roadmap
+```bash
+cargo install just
+```
 
-* [x] Product Research
-* [x] Product Design
-* [x] Engineering Design
-* [ ] Repository Foundation
-* [ ] Flutter Application
-* [ ] Rust Backend
-* [ ] AI Integration
-* [ ] Closed Beta
-* [ ] Public MVP Launch
+### Step 1: Copy Environment Configuration
+Create your local `.env` configuration file from the template (when available):
+```bash
+cp .env.example .env
+```
 
----
+### Step 2: Workspace Setup
+Verify your Flutter and Rust toolchains:
+```bash
+just setup
+```
 
-## 🤝 Contributing
+## 5. Testing Suite (Crucial Verification)
+Open-source contributions must pass the comprehensive verification suite.
 
-We welcome developers, educators, designers, translators, writers, and Bitcoin enthusiasts.
+### Running Backend Tests (Rust)
+```bash
+just test-backend
+```
 
-Please read **CONTRIBUTING.md** before opening an issue or pull request.
+### Running Frontend Tests (Flutter)
+```bash
+just test-frontend
+```
 
----
+## 6. Security
+If you discover a security vulnerability, please do not open a public issue. Follow the guidelines in [SECURITY.md](SECURITY.md) or contact `security@satori.dev` directly.
 
-## 💬 Community
-
-Coming Soon
-
-* GitHub Discussions
-* Discord
-* X
-* LinkedIn
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-
-
----
-
-<div align="center">
-
-**If you find Satori valuable, consider giving the project a ⭐ on GitHub.**
-
-</div>
+## 7. License
+Satori is released under the [MIT License](LICENSE).
