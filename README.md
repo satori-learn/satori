@@ -1,10 +1,20 @@
-# Satori 🌸
-**Understand Bitcoin. Naturally.**
+<div align="center">
+  <img src="docs/assets/logo5.png" alt="Satori" width="240" />
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+  <br />
+  <br />
 
-[Code of Conduct](CODE_OF_CONDUCT.md) • [Contributing](CONTRIBUTING.md) • [Roadmap](ROADMAP.md) • [Security](SECURITY.md) • [Changelog](CHANGELOG.md)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+  <p>
+    <a href="CODE_OF_CONDUCT.md">Code of Conduct</a> •
+    <a href="CONTRIBUTING.md">Contributing</a> •
+    <a href="ROADMAP.md">Roadmap</a> •
+    <a href="SECURITY.md">Security</a> •
+    <a href="CHANGELOG.md">Changelog</a>
+  </p>
+</div>
 
 ---
 
