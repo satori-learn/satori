@@ -1,4 +1,8 @@
-# Contributing to Satori 🌸
+# Contributing to Satori <div align="center">
+  <img src="docs/assets/logo5.png" alt="Satori" width="240" />
+
+  <br />
+  <br />
 
 Welcome to Satori! Thank you for your interest in contributing to the world's most trusted platform for learning Bitcoin through personalized, AI-powered education.
 
