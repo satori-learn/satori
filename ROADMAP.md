@@ -4,24 +4,24 @@ This roadmap outlines the development journey of **Satori** from initial reposit
 
 ---
 
-## Phase 1: Foundation 🏁 (Current)
+## Phase 1: Foundation 🏁 (Completed)
 * [x] Initialize open-source repository and architectural structure
 * [x] Establish Core Product Requirements Document (PRD)
 * [x] Formulate community guidelines (Contributing, Code of Conduct, Security)
 * [x] Setup GitHub issue templates, PR templates, and project workflows
-* [ ] Define unified build automation (`Justfile`) and workspace layout
+* [x] Define unified build automation (`Justfile`) and workspace layout
 
-## Phase 2: Flutter Mobile Client 📱
-* [ ] Scaffold multi-platform mobile application (iOS & Android)
+## Phase 2: Flutter Mobile Client 📱 (In Progress)
+* [x] Scaffold multi-platform mobile application (iOS & Android)
 * [ ] Implement core design system and beginner-friendly UI/UX aesthetics
 * [ ] Build conversational chat interface for interacting with Ora
 * [ ] Create offline storage abstraction layer for local learning state
 
-## Phase 3: Rust Backend Core ⚙️
-* [ ] Scaffold high-performance Rust workspaces (`crates/`)
+## Phase 3: Rust Backend Core ⚙️ (In Progress)
+* [x] Scaffold high-performance Rust workspaces (`crates/`)
 * [ ] Implement core data schemas for curriculum progression and user profiles
 * [ ] Build API endpoints for content syncing and AI interaction bridging
-* [ ] Establish comprehensive unit and integration testing pipelines
+* [x] Establish comprehensive unit and integration testing pipelines
 
 ## Phase 4: Ora AI Teacher Integration 🤖
 * [ ] Integrate AI conversational engine pipeline
