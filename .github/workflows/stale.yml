@@ -1,0 +1,25 @@
+name: Stale Issues & PRs Cleanup 🧹
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          stale-issue-message: 'This issue has been automatically marked as stale because it has not had recent activity for 60 days. It will be closed in 14 days if no further activity occurs. Thank you for your contributions to Satori!'
+          stale-pr-message: 'This pull request has been automatically marked as stale because it has not had recent activity for 60 days. It will be closed in 14 days if no further activity occurs. Thank you for your contributions to Satori!'
+          days-before-stale: 60
+          days-before-close: 14
+          stale-issue-label: 'stale'
+          stale-pr-label: 'stale'
+          exempt-issue-labels: 'good first issue,help wanted,security,roadmap'
+          exempt-pr-labels: 'needs review,security'

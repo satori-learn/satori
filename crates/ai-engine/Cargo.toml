@@ -1,0 +1,10 @@
+[package]
+name = "ai-engine"
+edition.workspace = true
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+shared = { workspace = true }
+knowledge-engine = { workspace = true }

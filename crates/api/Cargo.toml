@@ -1,0 +1,14 @@
+[package]
+name = "api"
+edition.workspace = true
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+shared = { workspace = true }
+ai-engine = { workspace = true }
+knowledge-engine = { workspace = true }
+learning-engine = { workspace = true }
+recommendation-engine = { workspace = true }
+storage = { workspace = true }

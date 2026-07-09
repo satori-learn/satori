@@ -1,0 +1,9 @@
+[package]
+name = "storage"
+edition.workspace = true
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+shared = { workspace = true }

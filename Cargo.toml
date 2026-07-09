@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/shared",
+    "crates/storage",
+    "crates/knowledge-engine",
+    "crates/learning-engine",
+    "crates/ai-engine",
+    "crates/recommendation-engine",
+    "crates/api"
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+authors = ["Satori Contributors"]
+license = "MIT"
+repository = "https://github.com/satori-learn/satori"
+
+[workspace.dependencies]
+shared = { path = "crates/shared" }
+storage = { path = "crates/storage" }
+knowledge-engine = { path = "crates/knowledge-engine" }
+learning-engine = { path = "crates/learning-engine" }
+ai-engine = { path = "crates/ai-engine" }
+recommendation-engine = { path = "crates/recommendation-engine" }
